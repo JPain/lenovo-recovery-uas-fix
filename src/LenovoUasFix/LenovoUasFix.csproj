@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Lenovo USB Recovery Creator 4.0.21 is a .NET 6, 32-bit, single-file app. -->
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>LenovoUasFix</AssemblyName>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
